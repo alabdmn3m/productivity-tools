@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>أدواتك بعد اللقاء</title>
+<meta name="description" content="لقاء «كيف ترفع إنتاجيتك الشخصية؟» في أربعة أسئلة، وأداتان تعينانك على تطبيقه: دفتر المهام ومؤقت التركيز.">
+<meta property="og:type" content="website"><meta property="og:locale" content="ar_SA">
+<meta property="og:title" content="أدواتك بعد اللقاء · كيف ترفع إنتاجيتك الشخصية؟">
+<meta property="og:description" content="لقاء في أربعة أسئلة، وأداتان تعينانك على الاستمرار: دفتر المهام ومؤقت التركيز.">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#522D8E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
 <style>
@@ -44,6 +48,9 @@ figcaption{font-size:15px;color:var(--muted)}
 details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--bg)}
 summary{cursor:pointer;font-weight:500;color:var(--accent)}
 textarea{width:100%;height:240px;margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--fg);font:14px/1.7 var(--font);resize:vertical;direction:rtl}
+.about{display:flex;flex-direction:column;gap:12px}
+.qs{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.qs li{background:var(--surface);border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:10px;padding:10px 14px;font-weight:500}
 .note{background:var(--soft);border-radius:12px;padding:12px 16px;font-size:16px;color:var(--fg)}
 .note b{color:var(--accent)}
 footer{color:var(--muted);font-size:15px;border-top:1px solid var(--line);padding-top:16px}
@@ -54,10 +61,22 @@ footer{color:var(--muted);font-size:15px;border-top:1px solid var(--line);paddin
 <body>
 <div id="app" dir="rtl" lang="ar"><main>
 <header>
-<p class="eyebrow">بعد اللقاء · كيف ترفع إنتاجيتك الشخصية؟</p>
-<h1>أداتان تعينانك على الاستمرار</h1>
-<p class="lead">كلتاهما اختيارية. تسهّلان التنفيذ ولا تغنيان عن لوحة أسبوعك ولا عن التمارين التي كتبتها اليوم.</p>
+<p class="eyebrow">جمعية مبادر · كيف ترفع إنتاجيتك الشخصية؟</p>
+<h1>أدواتك بعد اللقاء</h1>
+<p class="lead">لقاء حضوري مدته ساعتان قدّمه عبدالرحمن العبدالمنعم، وهذه الصفحة تجمع الأداتين اللتين تعينانك على تطبيق ما فيه.</p>
 </header>
+
+<section class="about" aria-labelledby="ab">
+<h2 id="ab">عن اللقاء</h2>
+<p>يعالج اللقاء الإنتاجية الشخصية في أربعة أسئلة:</p>
+<ul class="qs">
+<li>ما الذي يستنزف أسبوعك؟</li>
+<li>كيف تختار أولوياتك؟</li>
+<li>كيف تحرس تركيزك؟</li>
+<li>كيف تغلق يومك؟</li>
+</ul>
+<p class="note"><b>الأداتان أدناه اختياريتان.</b> تسهّلان التنفيذ ولا تغنيان عن لوحة أسبوعك ولا عن التمارين التي كتبتها في اللقاء. ومن لم يحضر يجد فيهما أداتين مفيدتين بذاتهما.</p>
+</section>
 
 <section class="tool" id="notebook" aria-labelledby="t1">
 <div class="hd"><span class="tag">خطّط · راجع أسبوعك</span><h2 id="t1">دفتر المهام</h2>
